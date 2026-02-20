@@ -1,0 +1,95 @@
+/* style.css - Temática nave espacial */
+
+/* Fondo oscuro como el espacio */
+body {
+    background-color: #0a0f1e;
+    font-family: 'Arial', sans-serif;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    min-height: 100vh;
+    margin: 0;
+    color: #b0e0ff; /* Color texto claro */
+}
+
+/* Estilo del reloj: aspecto digital futurista */
+#textoAlarma {
+    font-family: 'Orbitron', monospace; /* Fuente digital */
+    font-size: 4rem;
+    color: #00ffff; /* Cian neón */
+    text-shadow: 0 0 10px #00ffff, 0 0 20px #00ffff; /* Efecto brillo */
+    background-color: #1a1f2f; /* Fondo oscuro metálico */
+    padding: 20px 40px;
+    border-radius: 10px;
+    border: 2px solid #3a4a6b; /* Borde metálico */
+    box-shadow: 0 0 20px rgba(0, 255, 255, 0.3); /* Resplandor */
+    letter-spacing: 5px; /* Espaciado para look digital */
+    transition: all 0.3s ease;
+}
+
+/* Clase para cuando suena la alarma: luces rojas de emergencia */
+#textoAlarma.alarma {
+    color: #ff4444; /* Rojo brillante */
+    text-shadow: 0 0 15px #ff0000, 0 0 30px #ff0000;
+    background-color: #2a1a1a; /* Fondo rojo oscuro */
+    border-color: #ff6666;
+    box-shadow: 0 0 30px rgba(255, 0, 0, 0.7);
+    animation: parpadeoAlarma 0.5s infinite; /* Parpadeo rápido de emergencia */
+}
+
+/* Animación de parpadeo tipo alerta de nave */
+@keyframes parpadeoAlarma {
+    0% { opacity: 1; }
+    50% { opacity: 0.4; }
+    100% { opacity: 1; }
+}
+
+/* Estilo para el input: panel de control */
+input[type="number"] {
+    background-color: #1e2538;
+    border: 2px solid #3e5a7a;
+    color: #aaddff;
+    font-family: 'Arial', sans-serif;
+    font-size: 1.2rem;
+    padding: 10px 15px;
+    border-radius: 5px;
+    margin: 10px;
+    text-align: center;
+    box-shadow: inset 0 0 10px #000000, 0 0 5px #3e5a7a;
+}
+
+/* Efecto foco en input */
+input[type="number"]:focus {
+    outline: none;
+    border-color: #00ffff;
+    box-shadow: 0 0 15px #00ffff;
+}
+
+/* Botón con estilo de nave espacial */
+button {
+    background-color: #2a3f5e;
+    border: 2px solid #4f8ac9;
+    color: white;
+    font-size: 1.3rem;
+    font-weight: bold;
+    padding: 10px 30px;
+    border-radius: 8px;
+    cursor: pointer;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    transition: all 0.2s;
+    box-shadow: 0 0 10px #4f8ac9;
+    margin: 10px;
+}
+
+button:hover {
+    background-color: #3e6a9e;
+    box-shadow: 0 0 20px #00ffff;
+    border-color: #00ffff;
+    transform: scale(1.05);
+}
+
+button:active {
+    transform: scale(0.95);
+}

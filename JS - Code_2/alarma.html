@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Reloj con Alarma</title>
+    <!-- Enlace al archivo CSS externo -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Campo para ingresar los segundos de la alarma -->
+    <input type="number" id="tiempoElegido" placeholder="Segundos" min="0">
+    
+    <!-- Botón para programar la alarma -->
+    <button id="btnAlarma">Alarma</button>
+    
+    <!-- Elemento que muestra la hora y se modifica al activarse la alarma -->
+    <h1 id="textoAlarma">00:00:00</h1>
+    
+    <!-- Elemento de audio oculto para reproducir el sonido de alarma -->
+    <audio id="audioAlarma" preload="auto">
+        <source src="mision-imposible-peliculas-.mp3" type="audio/mpeg">
+        Tu navegador no soporta audio.
+    </audio>
+    
+    <!-- Enlace al archivo JavaScript externo -->
+    <script src="script.js"></script>
+</body>
+</html>
